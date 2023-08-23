@@ -10,4 +10,32 @@ A regular parameter cell consists of a combobox to choose active definition and 
 
 ![image](https://github.com/DarthPointer/VirtualAttackTable/assets/48957477/54787894-f0a6-471b-a23c-d5ea2cb0b575)
 
+If the value you input could not be parsed as a valid value, the input field will be lit with yellow background.
 
+![image](https://github.com/DarthPointer/VirtualAttackTable/assets/48957477/c1e1f322-6681-454d-a87a-19a21b94883b)
+
+
+## AoB
+Angle on Bow is one of the numeric parameters of an attack target. In order to reflect a "typical" AoB TDC dial
+
+![image](https://github.com/DarthPointer/VirtualAttackTable/assets/48957477/80524ab9-bc25-416a-91ed-8d0b8a26169f)
+
+the parameter cells of AoB are coupled with a side/quarter selector. The angle values displayed are angles "from bow" within 0 to 0.5 of full turn, either left or right of bow - depending on what side or quarter is selected. AoB 30 port:
+
+![image](https://github.com/DarthPointer/VirtualAttackTable/assets/48957477/b856a415-079d-44a2-bbb9-901ce67e622c)
+
+AoB 30 stb:
+
+![image](https://github.com/DarthPointer/VirtualAttackTable/assets/48957477/2697241c-f1f2-4e0f-9714-d0287d8eb483)
+
+When the AoB cell is in arbitrary definition mode, the selector switches between sides. If you switch to a calculated definition that relies on other parameters and defines the angle within an AoB quarter, the selector will determine for which quarter the value is calculated.
+
+## Setting arbitrary reference dimensions with ship image dialog
+
+Apart from being able to input the reference absolute length and height directly as numbers, you can also click the ship image in the attack table row to open a special dialog.
+
+![image](https://github.com/DarthPointer/VirtualAttackTable/assets/48957477/7f5123d8-4bf9-4a27-8aa5-721cc4ad5a72)
+
+![image](https://github.com/DarthPointer/VirtualAttackTable/assets/48957477/e9039015-29eb-427e-a14c-108ff101f3ce)
+
+The ship is outlined in a rectangle with 2 vertical and 2 horizontal lines (displayed to make sure the app sees the bow, stern, highest tips and waterline correctly). The other 2 lines follow your cursor. Move them to delimit the reference dimensions you want and mouseclick to stop tracking your cursor. If you want to adjust the position of the reference dimensions crosshair, click the image again. Once you set the cursor to delimit the reference points you wish, use the 4 buttons on the right of the image to select which dimensions to set into attack table data. This will both change the arbitrary value of height/length and set the corresponding table cell to use it.
