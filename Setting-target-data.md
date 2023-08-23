@@ -1,0 +1,1 @@
+Prior to using the attack table itself, you have to create an attack entry via an identification tab. See [this](Identifying-a-ship) page for instructions.
