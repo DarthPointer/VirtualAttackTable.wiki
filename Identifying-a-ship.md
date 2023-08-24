@@ -14,3 +14,7 @@ Once you find a match for your ship, select it by clicking and use the tick butt
 You should find here the ship you identified.
 
 ![image](https://github.com/DarthPointer/VirtualAttackTable/assets/48957477/591893c6-3117-46f2-a22b-1b62cb40d8b5)
+
+You may keep as many identification tabs saved as you wish, but these are not bound to the attack table entries created and only stay there to allow you keep multiple states of ship filters preserved. Open an identification tab and click the `x` in the top right of it if you want it be closed and removed from the left sidebar.
+
+![image](https://github.com/DarthPointer/VirtualAttackTable/assets/48957477/d71cf254-ae7d-48ec-8bd3-46fa6214c591)
