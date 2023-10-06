@@ -30,6 +30,16 @@ AoB 30 stb:
 
 When the AoB cell is in arbitrary definition mode, the selector switches between sides. If you switch to a calculated definition that relies on other parameters and defines the angle within an AoB quarter, the selector will determine for which quarter the value is calculated.
 
+## Saving calculated data
+
+![image](https://github.com/DarthPointer/VirtualAttackTable/assets/48957477/b78af36a-a7cd-4324-90af-1dff745be96d)
+
+Every parameter cell that has at least one arbitrary and one calculated definition has an "extra" option in the definition selection list. `Save to Arbitrary` copies the calculated value over to the arbitrary definition and switches the cell to it.
+
+![image](https://github.com/DarthPointer/VirtualAttackTable/assets/48957477/18eec494-db67-42d6-ba70-61ebd13face6)
+![image](https://github.com/DarthPointer/VirtualAttackTable/assets/48957477/5c635019-0037-4ebb-9d27-393fdc88292d)
+
+
 ## Setting arbitrary reference dimensions with ship image dialog
 
 Apart from being able to input the reference absolute length and height directly as numbers, you can also click the ship image in the attack table row to open a special dialog.
