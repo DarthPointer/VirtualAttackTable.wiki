@@ -7,3 +7,6 @@ In order to use the application:
 - Download and unpack built server zip (Named VirtualAttackTableServerX.X.X) from the latest [Release](https://github.com/DarthPointer/VirtualAttackTable/releases/latest).
 - Run `000_run_*.cmd`. As of now there is not much point in running the `open` one because each client will have a separate attack table and won't be able to interact with others. If you want to change the port the server will use, edit the correspinding .cmd file.
 - Connect to the server with your browser (type `[server IP/localhost]:[server port]`).
+
+Learn how to use the app here:
+- [](/Identifying-a-ship)
