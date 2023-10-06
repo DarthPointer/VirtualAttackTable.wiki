@@ -11,3 +11,4 @@ In order to use the application:
 Learn how to use the app here:
 - [Ship identification](Identifying-a-ship)
 - [Storing and calculating target data](Setting-target-data)
+- [Saving session state to files and loading it back](Saving-Session-State)
