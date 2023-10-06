@@ -9,5 +9,5 @@ In order to use the application:
 - Connect to the server with your browser (type `[server IP/localhost]:[server port]`).
 
 Learn how to use the app here:
-- [Ship identification](/Identifying-a-ship)
-- [Storing and calculating target data](/Setting-target-data)
+- [Ship identification](Identifying-a-ship)
+- [Storing and calculating target data](Setting-target-data)
